@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "adrihosan": {
+      "type": "http",
+      "url": "https://mcp.adrihosan.com/mcp"
+    }
+  }
+}

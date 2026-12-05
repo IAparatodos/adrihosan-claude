@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "adrihosan",
+  "description": "Plugins de Adrihosan para Claude Code: catálogo de materiales de reforma y asesor de compra.",
+  "owner": {
+    "name": "Adrihosan",
+    "url": "https://www.adrihosan.com"
+  },
+  "plugins": [
+    {
+      "name": "adrihosan",
+      "description": "Catálogo de adrihosan.com dentro de Claude: azulejos, suelos, platos de ducha, mamparas, grifería y sanitarios con precio, ficha y guías. Incluye un asesor de compra que calcula cajas y metros.",
+      "author": { "name": "Adrihosan" },
+      "category": "shopping",
+      "source": "./plugins/adrihosan",
+      "homepage": "https://www.adrihosan.com"
+    }
+  ]
+}
