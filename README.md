@@ -16,3 +16,7 @@ En Claude Code:
 | Plugin | Qué hace |
 |---|---|
 | [`adrihosan`](plugins/adrihosan/) | Catálogo de adrihosan.com dentro de Claude y un asesor de compra que calcula cajas y metros. |
+
+## Licencia
+
+MIT, salvo el nombre y el logo de Adrihosan (marca registrada). Ver [LICENSE](LICENSE).

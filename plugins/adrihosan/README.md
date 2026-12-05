@@ -30,3 +30,7 @@ Los precios de adrihosan.com van **sin IVA**, y Claude los da siempre con «+ IV
 ## Contacto
 
 Para comprar o para cualquier cosa de un pedido, habla con la tienda: [adrihosan.com/contacto](https://www.adrihosan.com/contacto/) · comercial@adrihosan.com · +34 96 195 71 36 · WhatsApp +34 647 145 730.
+
+## Licencia
+
+MIT. El nombre y el logo de Adrihosan son marca registrada y no entran en la licencia. Ver [LICENSE](LICENSE).
