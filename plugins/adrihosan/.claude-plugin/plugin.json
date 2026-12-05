@@ -1,6 +1,6 @@
 {
   "name": "adrihosan",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Catálogo de adrihosan.com dentro de Claude: azulejos, suelos, platos de ducha, mamparas, grifería y sanitarios con precio, ficha y guías. Incluye un asesor de compra que calcula cajas y metros.",
   "author": {
     "name": "Adrihosan",
@@ -17,6 +17,5 @@
     "catálogo"
   ],
   "privacyPolicyUrl": "https://www.adrihosan.com/politica-privacidad/",
-  "icon": ".claude-plugin/icon.png",
   "license": "MIT"
 }
