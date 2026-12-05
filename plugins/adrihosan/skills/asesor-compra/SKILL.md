@@ -21,7 +21,7 @@ El plugin conecta Claude con el catálogo público de Adrihosan. No necesita cla
 
 1. Antes de buscar, saca el tipo de producto, la medida y el uso. Pregunta de una en una solo lo que impida elegir. En cerámica: suelo o pared, interior o exterior, y si va a mojarse. En platos de ducha y mamparas: medidas del hueco y si va de pared a pared, en esquina o con un lado libre.
 2. Llama a **Categorías de producto** y apunta el `id` de la categoría que encaja (por ejemplo «Platos de ducha» o «Platos de ducha de resina»).
-3. Busca con **una o dos palabras** y pasa ese `id` en `categoria`. Usa siempre el número: con el nombre o el slug de la categoría la búsqueda vuelve vacía.
+3. Busca con **una o dos palabras** y pasa ese `id` en `categoria` (también vale el slug de la categoría).
 4. La búsqueda sin categoría mezcla familias: «plato de ducha» puede devolver azulejos. Descarta cualquier resultado cuyo nombre o categorías no sean lo que la persona pidió.
 5. Si no sale nada, prueba otra palabra (la medida, «120x80»; el acabado, «pizarra»; el material) o una categoría vecina. Si sigue sin salir, dilo y pasa al contacto de la tienda.
 
