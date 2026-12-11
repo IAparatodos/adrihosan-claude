@@ -1,19 +1,10 @@
-# Adrihosan para Claude Code
+# Adrihosan para Claude
 
-Con este plugin, Claude consulta el catálogo de [adrihosan.com](https://www.adrihosan.com) mientras hablas con él: azulejos, suelos, porcelánico, platos de ducha, mamparas, grifería, sanitarios y muebles de baño, con su precio y el enlace a la ficha. También lee las guías del blog.
-
-## Instalar
-
-En Claude Code:
-
-```
-/plugin marketplace add IAparatodos/adrihosan-claude
-/plugin install adrihosan@adrihosan
-```
+Con este plugin, Claude consulta el catálogo de la tienda Adrihosan mientras hablas con él: azulejos, suelos, porcelánico, platos de ducha, mamparas, grifería, sanitarios y muebles de baño, con su precio y el enlace a la ficha. También lee las guías del blog.
 
 ## Qué trae
 
-- **Conexión al catálogo** (`https://mcp.adrihosan.com/mcp`). Es pública y de solo lectura, y no pide claves. Claude ve lo mismo que ves tú en la web: productos, categorías, blog y preguntas frecuentes. Nada de pedidos ni datos de clientes.
+- **Conexión al catálogo**. Es pública y de solo lectura, y no pide claves. Claude ve lo mismo que ves tú en la tienda: productos, categorías, blog y preguntas frecuentes. Nada de pedidos ni datos de clientes.
 - **Skill `asesor-compra`**. Te ayuda a elegir entre modelos y te dice cuántas cajas necesitas para tus metros. Las dudas de envío o devolución las contesta con lo que dice la tienda.
 
 ## Ejemplos
@@ -25,12 +16,12 @@ En Claude Code:
 
 ## Precios
 
-Los precios de adrihosan.com van **sin IVA**, y Claude los da siempre con «+ IVA». Los portes salen en el carrito según tu código postal.
+Los precios de la tienda van **sin IVA**, y Claude los da siempre con «+ IVA». Los portes salen en el carrito según tu código postal.
 
 ## Contacto
 
-Para comprar o para cualquier cosa de un pedido, habla con la tienda: [adrihosan.com/contacto](https://www.adrihosan.com/contacto/) · comercial@adrihosan.com · +34 96 195 71 36 · WhatsApp +34 647 145 730.
+Para comprar o para cualquier cosa de un pedido, habla con la tienda por teléfono (+34 96 195 71 36), por WhatsApp (+34 647 145 730) o desde su página de contacto.
 
 ## Licencia
 
-MIT. El nombre y el logo de Adrihosan son marca registrada y no entran en la licencia. Ver [LICENSE](LICENSE).
+MIT. El nombre y el logo de Adrihosan son marca registrada y no entran en la licencia.

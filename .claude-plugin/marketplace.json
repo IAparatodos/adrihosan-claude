@@ -9,7 +9,7 @@
   "plugins": [
     {
       "name": "adrihosan",
-      "description": "Catálogo de adrihosan.com dentro de Claude: azulejos, suelos, platos de ducha, mamparas, grifería y sanitarios con precio, ficha y guías. Incluye un asesor de compra que calcula cajas y metros.",
+      "description": "Catálogo de la tienda Adrihosan dentro de Claude: azulejos, suelos, platos de ducha, mamparas, grifería y sanitarios con precio, ficha y guías. Incluye un asesor de compra que calcula cajas y metros.",
       "author": { "name": "Adrihosan" },
       "category": "shopping",
       "source": "./plugins/adrihosan",
